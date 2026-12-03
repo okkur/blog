@@ -1,19 +1,31 @@
 [build]
   publish = "public"
-  command = "hugo --minify"
+  command = """
+    mkdir -p "${HOME}/.local" && \
+    curl -sfL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -C "${HOME}/.local" -xzf - && \
+    export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+    hugo --minify
+  """
+
+[build.environment]
+  HUGO_VERSION = "0.170.1"
+  DART_SASS_VERSION = "1.108.2"
 
 [context.production.environment]
-  HUGO_VERSION = "0.58.3"
   HUGO_ENV = "production"
 
 [context.deploy-preview]
-  command = "hugo -b $DEPLOY_PRIME_URL --minify"
-
-[context.deploy-preview.environment]
-  HUGO_VERSION = "0.58.3"
+  command = """
+    mkdir -p "${HOME}/.local" && \
+    curl -sfL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -C "${HOME}/.local" -xzf - && \
+    export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+    hugo -b "$DEPLOY_PRIME_URL" --minify
+  """
 
 [context.branch-deploy]
-  command = "hugo -b $DEPLOY_PRIME_URL --minify"
-
-[context.branch-deploy.environment]
-  HUGO_VERSION = "0.58.3"
+  command = """
+    mkdir -p "${HOME}/.local" && \
+    curl -sfL "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" | tar -C "${HOME}/.local" -xzf - && \
+    export PATH="${HOME}/.local/dart-sass:${PATH}" && \
+    hugo -b "$DEPLOY_PRIME_URL" --minify
+  """

@@ -1,11 +1,12 @@
 # Site settings
-baseurl = "https://blog.okkur.org"
-languageCode = "en-us"
+baseURL = "https://blog.okkur.org"
+locale = "en-us"
+defaultContentLanguage = "en"
 title = "Okkur - Blog"
 theme = "syna"
 version = "0.1.0"
 enableGitInfo = true
-disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
+disableKinds = ["rss", "taxonomy"]
 
 [outputs]
   home = ["HTML", "JSON"]
@@ -14,16 +15,10 @@ disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
 date = ["date", "lastmod"]
 lastmod = ["lastmod", ":git", "date"]
 
-DefaultContentLanguage = "en"
-
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
      unsafe = true
-
-  # disable highlighting until #672 is fixed
-  [markup.highlight]
-    codeFences = false
 
 [params]
   name = "Okkur Labs"
