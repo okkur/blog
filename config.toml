@@ -34,6 +34,9 @@ lastmod = ["lastmod", ":git", "date"]
     favicon_ico_sizes = "16x16 32x32 48x48"
     favicon_svg = "favicon.svg"
 
+  [params.fontawesome]
+    subsets = ["brands", "solid"]
+
   # Piwik tracking
   [params.analytics.piwik]
     url = "https://stats.okkur.net"
@@ -60,7 +63,7 @@ lastmod = ["lastmod", ":git", "date"]
 
 [[menu.main]]
   url = "https://about.okkur.org/sustain/"
-  name = "Sponser & Sustain"
+  name = "Sponsor & Sustain"
   weight = 40
 
 [[menu.main]]
@@ -76,4 +79,4 @@ lastmod = ["lastmod", ":git", "date"]
 [[menu.copyright_footer]]
   url = "https://about.okkur.org/imprint/"
   name = "Imprint"
-  weight = 10
+  weight = 20
