@@ -4,6 +4,7 @@ date = "2019-12-05"
 weight = 10
 
 title = "Create a blog using Hugo and Syna"
+heading = "h1"
 title_align = "left"
 
 display_date = true

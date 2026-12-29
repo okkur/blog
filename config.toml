@@ -6,7 +6,7 @@ title = "Okkur - Blog"
 theme = "syna"
 version = "0.1.0"
 enableGitInfo = true
-disableKinds = ["rss", "taxonomy"]
+disableKinds = ["rss", "taxonomy", "term"]
 
 [outputs]
   home = ["HTML", "JSON"]
