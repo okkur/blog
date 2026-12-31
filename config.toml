@@ -39,11 +39,11 @@ lastmod = ["lastmod", ":git", "date"]
   [params.fontawesome]
     subsets = ["brands", "solid"]
 
-  # Piwik tracking
-  [params.analytics.piwik]
-    url = "https://stats.okkur.net"
-    id = "19"
-    domain = "blog.okkur.org" # Track subdomains via "*.example.com"
+  # Piwik tracking (disabled for now)
+  #[params.analytics.piwik]
+  #  url = "https://stats.okkur.net"
+  #  id = "19"
+  #  domain = "blog.okkur.org" # Track subdomains via "*.example.com"
 
 # main/prepend/postpend menus are displayed in nav fragment.
 # Keep an eye out for updates. These will be moved out to make navbar more
