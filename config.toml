@@ -1,15 +1,16 @@
 # Site settings
-baseURL = "https://blog.okkur.org"
+baseURL = "https://blog.okkur.org/"
 locale = "en-us"
 defaultContentLanguage = "en"
 title = "Okkur - Blog"
 theme = "syna"
 version = "0.1.0"
 enableGitInfo = true
-disableKinds = ["rss", "taxonomy", "term"]
+disableKinds = ["taxonomy", "term"]
 
 [outputs]
-  home = ["HTML", "JSON"]
+  home = ["HTML", "JSON", "RSS"]
+  section = ["HTML"]
 
 [frontmatter]
 date = ["date", "lastmod"]
